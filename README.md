@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Prathamesh 👋
 
-<!--
-**Prathamesh-Dharmadhikari/Prathamesh-Dharmadhikari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Supply Planner | Material Planner | Inventory & Replenishment Planner**
 
-Here are some ideas to get you started:
+Supply planner with 3+ years of experience in material planning, inventory optimization and supplier delivery management, using SAP, Excel and Power BI. Based in Esslingen, Germany, and open to full-time opportunities.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌐 **Portfolio:** [prathamesh-dharmadhikari.github.io](https://prathamesh-dharmadhikari.github.io)  
+💼 **LinkedIn:** [linkedin.com/in/prathamdharmadhikari29](https://www.linkedin.com/in/prathamdharmadhikari29)
+
+### Featured project
+**[AI Inventory Copilot](https://github.com/Prathamesh-Dharmadhikari/ai-inventory-copilot)**: spare-parts planning for 300 parts with ABC/XYZ safety stock, a Power BI dashboard and a Python web app with an AI assistant.  
+▶️ [Open the live app](https://ai-inventory-copilot-prathamesh.streamlit.app/)
+
+**Tools:** SAP S/4HANA & R/3 · Excel · Power BI · SQL · Python
